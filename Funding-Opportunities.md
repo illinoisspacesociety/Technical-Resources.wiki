@@ -1,4 +1,4 @@
-# How Do I Get Money?
+* # How Do I Get Money?
 Funding is a tricky thing. There are a few things that ISS has done in the past to make money. 
 * SORF
 * SSC
@@ -19,4 +19,5 @@ Look at some of these successful campaigns.
 * Petition the college
 * Petition the department
 * Partner with a business(es)
-* Partner with the college or department to serve as a frontman for what goes on. You get publicity and the department does. Alumni notice you, businesses notice you, and the department is happy with you. This is a dangerous game however, and a large external TEAM is recommended. 
+* Partner with the college or department to serve as a frontman for what goes on. 
+** You get publicity and the department does. Alumni notice you, businesses notice you, and the department is happy with you. This is a dangerous game however, and a large external TEAM is recommended. 
