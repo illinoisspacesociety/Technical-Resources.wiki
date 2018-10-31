@@ -10,5 +10,7 @@ This page provides links to a variety of sites that focus on rocket and rocket e
 Avionics are the computers and sensors that go onboard the rocket to provide useful data for ensuring a safe and proper trajectory according to what you want. 
 ## 
 # Management
+## [Project Safety](https://github.com/illinoisspacesociety/Technical-Resources/wiki/Project-Safety)
+## [Useful Management Schemes and Protips]()
 ## [Funding Sources](https://github.com/illinoisspacesociety/Technical-Resources/wiki/Funding-Opportunities)
 Your project needs money, but you aren't sure how to get it. This page can explain some of that, and give you good selling points if you haven't thought of them already. 
