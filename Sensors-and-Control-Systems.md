@@ -1,0 +1,2 @@
+# Sensors
+* [Here](https://www.reddit.com/r/rocketry/comments/9stzg8/airbrake_apogee_control_sytem/) is a thread on the rocketry subreddit detailing some common issues with onboard sensors. There are some pro tips in there and will really make you think about what sensors you want to use, whether they are naked or on a breakout board, and how to choose them for the situation. 
