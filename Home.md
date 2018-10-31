@@ -1,4 +1,4 @@
-Welcome to the Useful-Resources wiki! This is a huge compilation of all the useful things that ISS has found out while working on these projects so that you don't have to figure them out all over again. Use this to make your own life easier. 
+Welcome to the Useful-Resources wiki! This is a huge compilation of all the useful things that Illinois Space Society has found out while working on various technical projects so that you don't have to figure them out all over again. Use this to make your own life easier. Visit http://iss.ae.illinois.edu/ for more information about our club!
 # Technical
 ## [General Rocketry Resources](https://github.com/illinoisspacesociety/Technical-Resources/wiki/Rocketry-Resources)
 This page provides links to a variety of sites that focus on rocket and rocket engine development. These are mainly forum posts and youtube videos, but also general part ordering information. 
