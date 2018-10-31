@@ -1,0 +1,1 @@
+Visit our website at http://iss.ae.illinois.edu/ for more information about our club!
