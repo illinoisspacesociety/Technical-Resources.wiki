@@ -1,10 +1,11 @@
 Welcome to the Useful-Resources wiki! This is a huge compilation of all the useful things that Illinois Space Society has found out while working on various technical projects so that you don't have to figure them out all over again. Use this to make your own life easier. Visit http://iss.ae.illinois.edu/ for more information about our club!
 # Read These FIRST
 ## [Why Even Do All This?](https://github.com/illinoisspacesociety/Technical-Resources/wiki/Why-Even-Do-All-of-This%3F)
+It is fundamentally important to ask why constantly, especially at the beginning. You not only have to convince yourself of why you should do something, but your fellow club members, your advisor, your department, and various funding sources. This article can give you good reason to stop and think for a second before jumping in. 
 ## [Project Safety](https://github.com/illinoisspacesociety/Technical-Resources/wiki/Project-Safety)
 Being safe is the first step to being successful if you want a cliche little thing to keep in mind the fact that you are working with very high power equipment. Things can light on fire, fall over and hit you, fly into you, explode in your face, or shock you. If you want to work in rocketry your whole life, you need to be developing these skills now. 
 ## [Management Schemes and Protips](https://github.com/illinoisspacesociety/Technical-Resources/wiki/Management-Schemes-and-Protips)
-
+If you are a technical lead, you need to be aware that nearly 50% of your time will have to be spent managing and scheduling and delegating out tasks. Very little of the design work is on your shoulders. This can be a shock and a disappointment, but if you are aware ahead of time, you can make a more informed decision. 
 ***
 
 # Technical
