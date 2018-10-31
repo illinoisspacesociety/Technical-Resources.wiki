@@ -1,0 +1,1 @@
+You can navigate this site using the sidebar or the [homepage](https://github.com/illinoisspacesociety/Technical-Resources/wiki). Hope your rocket building is going well!
