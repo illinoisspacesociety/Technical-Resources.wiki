@@ -1,1 +1,5 @@
-ddddddd
+# Competition Trips
+Competition trips are a critical part of a project. Getting to showcase your hard work and the design and how clever you are is really a nice ego boost. Also, if you have followed all of these rules and pro-tips properly, you should have a working rocket/tool/mech-robot at the end of it. That's better than about 50% of teams by the way. 
+
+## Conduct
+However, there are some critical rules to follow while on these trips. As a team member, you are representing ISS, the Department, the University, or even the entire state depending on what you are doing. Since you are a representative, you need to be thinking critically about your decisions and the decisions of those around you. The reason this is important is because ISS COULD BE SHUT DOWN IF SOMETHING GOES WRONG. If you have team members who drink publicly, smoke weed, or pull generally dumb moves in a space that we are staying (competition space, hotels, NASA), you are putting the ENTIRE society in jeopardy. If anyone of authority finds out about what goes on, the club could be shut down. Even over something as simple as drinking with a couple of buds. 
