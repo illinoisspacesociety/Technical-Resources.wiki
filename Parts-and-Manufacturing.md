@@ -7,7 +7,7 @@ Location: https://goo.gl/maps/rUHuwkkGwdv
 Phone: (217) 355-1244
 
 ## [Home Depot](https://www.homedepot.com/)
-Home Depot has pretty much anything, but you will have to go through the refund process to get anything. 
+Home Depot has pretty much anything, but you will have to go through the refund process for any purchases. Where we typically go for hardware if we are in a time crunch. 
 
 Location: https://goo.gl/maps/8hcJ6zzTC432
 
