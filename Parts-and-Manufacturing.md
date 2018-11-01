@@ -5,6 +5,13 @@ CU Wood is a local woodworking shop. It has a lot of tools, but the main product
 Location: https://goo.gl/maps/rUHuwkkGwdv
 
 Phone: (217) 355-1244
+
+## [Home Depot](https://www.homedepot.com/)
+Home Depot has pretty much anything, but you will have to go through the refund process to get anything. 
+
+Location: https://goo.gl/maps/8hcJ6zzTC432
+
+Phone: (217) 356-2629 
 # Machine Shops
 * FabLab: South Quad
 * Talbot Machine Shope
