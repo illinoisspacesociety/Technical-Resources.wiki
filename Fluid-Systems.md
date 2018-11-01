@@ -1,0 +1,4 @@
+If ISS is going to be involved with more and more high power rocketry competitions like IREC, they need to be acquainted with high pressure fluid flow systems. This page covers common parts and practices for working on rocketry-specific fluid flow systems. A lot of materials are incompatible with various fuels and oxidizers, so making the right choice is critical to maintaining safety for the members and the vehicle. 
+# Fittings and Connectors
+## [Quick Connectors](https://www.quickdisconnectcouplings.com/quick-connectors/)
+Quick connect/disconnect fittings are useful for well, quick connecting and disconnecting from a hosing system. The website above offers detailed descriptions of different types and their use-cases, along with some providers. Check with the other online sources listed in [Parts Sourcing and Manufacturing](https://github.com/illinoisspacesociety/Technical-Resources/wiki/Parts-Sourcing-and-Manufacturing) to find these connectors as well. 
