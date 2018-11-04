@@ -5,7 +5,7 @@ UIUC has training courses and materials for students to complete before working 
 Used for students to understand safety in a shop. It also has tutorials and detailed descriptions of how different shop machines work. 
 ## [UIUC Lab Safety Website](https://www.drs.illinois.edu/)
 This website has all trainings/materials required for working in a lab. If you navigate to the "Training" dropdown menu, you can see most of the relevant ones. The two most relevant to ISS are 
-* [Lab Safety Training](https://ovcrportal.research.illinois.edu/Training/Overview.aspx?TrainingId=67)
+* [Lab Safety Training](https://ovcrportal.research.illinois.edu/Training/Overview.aspx?TrainingId=67) (this one is REQUIRED for anyone working in the 7/18 labs of Talbot
 * [Compressed Gases and Cryogens Safety](https://ovcrportal.research.illinois.edu/Training/Overview.aspx?TrainingId=271). 
 
 However, in order to know what else you should be taking, you can go to the [Training Checklist](https://www.drs.illinois.edu/Training/TrainingChecklist) and choose what options are relevant to you. 
