@@ -1,4 +1,5 @@
 # Why Is Safety Important?
+Eyeball Protection: https://youtu.be/E6B3uvhrcQk
 # UIUC-Specific Safety
 UIUC has training courses and materials for students to complete before working in lab spaces or on specific projects. It also has resources for students looking to participate in the Engineering Student Projects Lab, or ESPL. These are listed below. 
 ## [Engineering Student Projects Lab Safety Website](https://wiki.illinois.edu/wiki/display/EDC/ESPL+Safety+policies)
