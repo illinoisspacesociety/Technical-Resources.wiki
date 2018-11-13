@@ -18,3 +18,5 @@ ISS has copies of these compiled into one single PDF, but if you need to downloa
 ISS also has a copy of these compiled into its safety plan but an individual document can be found here. 
 ## [Friends of Amateur Rocketry Safety](https://friendsofamateurrocketry.org/safety/)
 Friends of Amateur Rocketry (FAR) are accustomed to experimental rocketry and encourage it, but safely. They have some web-pages on safety, however it is not very extensive. 
+## [Code of Federal Regulations for High-Altitude Vehicles](https://www.ecfr.gov/cgi-bin/text-idx?rgn=div5&node=14:2.0.1.3.15)
+This code is the federal regulations for anything going really high into the atmosphere. This includes some high power rockets.
