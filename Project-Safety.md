@@ -11,3 +11,6 @@ This website has all trainings/materials required for working in a lab. If you n
 * [Lab Safety Training](https://ovcrportal.research.illinois.edu/Training/Overview.aspx?TrainingId=67) (this one is REQUIRED for anyone working in the 7/18 labs of Talbot)
 * [Compressed Gases and Cryogens Safety](https://ovcrportal.research.illinois.edu/Training/Overview.aspx?TrainingId=271). 
 However, in order to know what else you should be taking, you can go to the [Training Checklist](https://www.drs.illinois.edu/Training/TrainingChecklist) and choose what options are relevant to you. 
+# High Power Rocketry Safety Resources
+## [Tripoli Safety Codes](http://www.tripoli.org/SafetyCode)
+ISS has copies of these compiled into one single PDF, but if you need to download them again, here is the location for that. 
