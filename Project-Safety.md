@@ -16,3 +16,5 @@ However, in order to know what else you should be taking, you can go to the [Tra
 ISS has copies of these compiled into one single PDF, but if you need to download them again, here is the location for that. 
 ## [NAR Safety Code](https://www.nar.org/safety-information/high-power-rocket-safety-code/)
 ISS also has a copy of these compiled into its safety plan but an individual document can be found here. 
+## [Friends of Amateur Rocketry Safety](https://friendsofamateurrocketry.org/safety/)
+Friends of Amateur Rocketry (FAR) are accustomed to experimental rocketry and encourage it, but safely. They have some web-pages on safety, however it is not very extensive. 
