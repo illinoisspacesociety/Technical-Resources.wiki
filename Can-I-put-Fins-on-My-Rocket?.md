@@ -1,0 +1,1 @@
+Reddit Post with fin stabilization: https://www.reddit.com/r/rocketry/comments/9wlx4d/question_building_an_self_stabilizing_system_and/
